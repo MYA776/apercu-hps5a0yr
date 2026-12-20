@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Rond du logo Oshi Sushi : tranche de saumon orange, veines blanches, deux fleurs de cerisier -->
+  <defs>
+    <radialGradient id="g" cx="62%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#e8783a"/>
+      <stop offset="0.6" stop-color="#dc682f"/>
+      <stop offset="1" stop-color="#b93521"/>
+    </radialGradient>
+    <clipPath id="c"><circle cx="50" cy="50" r="48"/></clipPath>
+  </defs>
+  <circle cx="50" cy="50" r="48" fill="url(#g)"/>
+  <g clip-path="url(#c)" fill="none" stroke="#fbe9df" stroke-linecap="round" opacity="0.9">
+    <path d="M8 30 C 30 26, 52 40, 58 70 S 66 96, 70 104" stroke-width="2.4"/>
+    <path d="M2 46 C 22 42, 40 54, 44 78 S 48 98, 50 104" stroke-width="2"/>
+    <path d="M18 14 C 42 12, 66 30, 72 58 S 80 88, 86 100" stroke-width="2.2"/>
+    <path d="M40 4 C 62 8, 80 24, 88 46" stroke-width="1.8"/>
+  </g>
+  <g fill="#fff">
+    <g transform="translate(66 30)">
+      <ellipse rx="4.2" ry="7" transform="rotate(0) translate(0 -6)"/>
+      <ellipse rx="4.2" ry="7" transform="rotate(72) translate(0 -6)"/>
+      <ellipse rx="4.2" ry="7" transform="rotate(144) translate(0 -6)"/>
+      <ellipse rx="4.2" ry="7" transform="rotate(216) translate(0 -6)"/>
+      <ellipse rx="4.2" ry="7" transform="rotate(288) translate(0 -6)"/>
+      <circle r="2.4" fill="#dc682f"/>
+    </g>
+    <g transform="translate(79 44) scale(0.62)">
+      <ellipse rx="4.2" ry="7" transform="rotate(20) translate(0 -6)"/>
+      <ellipse rx="4.2" ry="7" transform="rotate(92) translate(0 -6)"/>
+      <ellipse rx="4.2" ry="7" transform="rotate(164) translate(0 -6)"/>
+      <ellipse rx="4.2" ry="7" transform="rotate(236) translate(0 -6)"/>
+      <ellipse rx="4.2" ry="7" transform="rotate(308) translate(0 -6)"/>
+      <circle r="2.4" fill="#dc682f"/>
+    </g>
+  </g>
+</svg>
